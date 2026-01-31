@@ -1,0 +1,55 @@
+[
+  {
+    "categoryId": "women_socks",
+    "categoryName": "Шкарпетки жіночі",
+    "unit": "пара",
+    "items": [
+      { "id": "women_short", "name": "короткі", "price": 10.25 },
+      { "id": "women_medium", "name": "середні", "price": 10.50 },
+      { "id": "women_high", "name": "високі", "price": 11.00 },
+      { "id": "women_medium_elastic", "name": "середня ризинка", "price": 11.25 },
+      { "id": "women_tennis", "name": "теніс", "price": 12.00 },
+      { "id": "women_terry", "name": "махра", "price": 15.00 },
+      { "id": "women_terry_short", "name": "махра короткі", "price": 14.50 },
+      { "id": "women_grass", "name": "\"травичка\"", "price": 18.00 },
+      { "id": "women_mink", "name": "\"норка\"", "price": 22.00 },
+      { "id": "women_viscose", "name": "віскоза", "price": 12.50 },
+      { "id": "women_acrylic", "name": "акрил катон", "price": 11.75 },
+      { "id": "women_cotton_short", "name": "бавовна короткі", "price": 11.00 },
+      { "id": "women_cotton_medium", "name": "бавовна середні", "price": 11.25 },
+      { "id": "women_cotton_high", "name": "бавовна високі", "price": 11.50 },
+      { "id": "women_cotton_tennis", "name": "бавовна теніс", "price": 12.50 }
+    ]
+  },
+  {
+    "categoryId": "men_socks",
+    "categoryName": "Шкарпетки чоловічі",
+    "unit": "пара",
+    "items": [
+      { "id": "men_short", "name": "короткі", "price": 10.75 },
+      { "id": "men_medium", "name": "середні", "price": 11.00 },
+      { "id": "men_high", "name": "високі", "price": 11.50 },
+      { "id": "men_medium_elastic", "name": "середня ризинка", "price": 11.75 },
+      { "id": "men_tennis", "name": "теніс", "price": 12.25 },
+      { "id": "men_terry", "name": "махра", "price": 16.00 },
+      { "id": "men_terry_medium", "name": "махра середні", "price": 15.50 },
+      { "id": "men_cotton_short", "name": "бавовна короткі", "price": 11.25 },
+      { "id": "men_cotton_medium", "name": "бавовна середні", "price": 11.50 },
+      { "id": "men_cotton_high", "name": "бавовна високі", "price": 12.00 },
+      { "id": "men_cotton_tennis", "name": "бавовна теніс", "price": 20.50 }
+    ]
+  },
+  {
+    "categoryId": "children_socks",
+    "categoryName": "Шкарпетки дитячі",
+    "unit": "пара",
+    "items": [
+      { "id": "child_classic", "name": "класичні", "price": 10.25 },
+      { "id": "child_22_24_classic", "name": "22-24 класичні", "price": 11.00 },
+      { "id": "child_medium_elastic", "name": "середня резинка", "price": 11.50 },
+      { "id": "child_22_24_elastic", "name": "22-24 середня резинка", "price": 12.00 },
+      { "id": "child_terry", "name": "махрові", "price": 14.00 },
+      { "id": "child_22_24_terry", "name": "22-24 махрові", "price": 16.00 }
+    ]
+  }
+]
